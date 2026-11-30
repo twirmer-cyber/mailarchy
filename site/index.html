@@ -150,7 +150,6 @@
           <div class="risiko" role="row"><span class="risiko-fall" role="cell" data-i18n="r2_t">Postfach voll, Ordner geleert, alte E-Mails aufgeräumt</span><span class="risiko-hilfe" role="cell" data-i18n="r2_d">Im Postfach Platz schaffen; das Archiv bleibt vollständig durchsuchbar.</span></div>
           <div class="risiko" role="row"><span class="risiko-fall" role="cell" data-i18n="r3_t">Anbieter oder PC gewechselt, Konto gekündigt</span><span class="risiko-hilfe" role="cell" data-i18n="r3_d">Das Archiv ist anbieterunabhängig. Für einen neuen PC genügt das Kopieren des Archivordners.</span></div>
           <div class="risiko" role="row"><span class="risiko-fall" role="cell" data-i18n="r4_t">Konto gehackt, Server gestört oder ausgefallen</span><span class="risiko-hilfe" role="cell" data-i18n="r4_d">Eine vollständige Kopie liegt auf Ihrem PC, optional mit AES-256 verschlüsselt.</span></div>
-          <div class="risiko" role="row"><span class="risiko-fall" role="cell" data-i18n="r5_t">Der Anbieter schließt das Konto oder stellt den Dienst ein</span><span class="risiko-hilfe" role="cell" data-i18n="r5_d">Alle E-Mails bleiben lesbar und als EML, MBOX oder PDF exportierbar.</span></div>
         </div>
         <p class="warum-hinweis" data-i18n="why_backup">Hinweis: Das Archiv ersetzt keine Datensicherung des PCs. Sichern Sie den Archivordner regelmäßig extern.</p>
       </div>
@@ -236,15 +235,6 @@
             <svg aria-hidden="true"><use href="#i-code"/></svg><span data-i18n="open_repo">Quelltext auf GitHub ansehen</span>
           </a>
         </div>
-        <nav class="gleise" aria-labelledby="gleise-titel">
-          <p class="gleise-titel" id="gleise-titel" data-i18n="open_board">Mitarbeit auf GitHub ist willkommen</p>
-          <ul>
-            <li><a href="{{REPO_URL}}/issues" rel="noopener"><span class="gleis-was" data-i18n="row_bug_t">Fehler gefunden?</span><span class="gleis-wohin"><span data-i18n="row_bug_d">Issue anlegen</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a></li>
-            <li><a href="{{REPO_URL}}/issues" rel="noopener"><span class="gleis-was" data-i18n="row_idea_t">Eine Idee?</span><span class="gleis-wohin"><span data-i18n="row_idea_d">Vorschlag als Issue</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a></li>
-            <li><a href="{{REPO_URL}}/pulls" rel="noopener"><span class="gleis-was" data-i18n="row_pr_t">Code verbessert?</span><span class="gleis-wohin"><span data-i18n="row_pr_d">Pull Request schicken</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a></li>
-            <li><a href="{{REPO_URL}}" rel="noopener"><span class="gleis-was" data-i18n="row_read_t">Nur neugierig?</span><span class="gleis-wohin"><span data-i18n="row_read_d">Code lesen</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a></li>
-          </ul>
-        </nav>
       </div>
     </section>
 
@@ -278,7 +268,6 @@
         <div>
           <h2 id="anmeldung-titel" data-i18n="signin_title">Gmail und Microsoft: Anmeldung mit dem Konto</h2>
           <p data-i18n-html="signin_p1">Gmail, Outlook.com, Hotmail und Microsoft 365 verbinden Sie über die Anmeldung beim Anbieter (OAuth). Die Anmeldung erfolgt im Browser; MailArchy erhält nur Lesezugriff und nie Ihr Kennwort.</p>
-          <p data-i18n="signin_p2">Die Download-Version enthält die nötigen App-Registrierungen. Eigene Client-IDs sind nur für selbst gebaute Versionen oder nach Firmenvorgabe nötig (Verwaltung → Anmeldung).</p>
         </div>
         <dl class="steckbrief anbieter">
           <div><dt data-i18n="prov_gmail">Gmail, Google Workspace</dt><dd data-i18n="prov_gmail_v">Google-Anmeldung oder App-Passwort.</dd></div>
@@ -436,11 +425,11 @@
           <details><summary data-i18n="q1">Braucht MailArchy eine Internetverbindung?</summary><p data-i18n="a1">Nur zum Abrufen von E-Mails und für die Update-Suche. Suchen, Lesen und Exportieren funktionieren offline.</p></details>
           <details><summary data-i18n="q2">Wo liegen meine Daten?</summary><p data-i18n="a2">In einem Ordner Ihrer Wahl auf Ihrem PC. Zum Sichern genügt das Kopieren dieses Ordners.</p></details>
           <details><summary data-i18n="q7">Warum warnt Windows beim ersten Start?</summary><p data-i18n="a7">SmartScreen warnt bei Programmen ohne kostenpflichtiges Signaturzertifikat. Der Quelltext ist auf GitHub einsehbar; Updates prüft MailArchy anhand einer Signatur.</p></details>
-          <details><summary data-i18n="q3">Funktioniert Gmail mit Zwei-Faktor-Anmeldung?</summary><p data-i18n="a3">Ja, per Google-Anmeldung oder App-Passwort. Siehe Anleitungen.</p></details>
           <details><summary data-i18n="q8">Und Outlook.com, Hotmail oder Microsoft 365?</summary><p data-i18n="a8">Ja, per eingebauter Microsoft-Anmeldung. Bei Firmenkonten kann eine Freigabe durch den Administrator nötig sein. Alternativ lassen sich Outlook-Datendateien (.pst/.ost) archivieren.</p></details>
           <details><summary data-i18n="q4">Gibt es MailArchy für Mac oder Linux?</summary><p data-i18n="a4">Nein, nur Windows 10 und 11. Der Webzugriff im Heimnetz funktioniert in jedem Browser.</p></details>
           <details><summary data-i18n="q5">Was passiert mit meinen E-Mails beim KI-Assistenten?</summary><p data-i18n="a5">Ohne Ihren eigenen Claude-Schlüssel ist der Assistent aus. Mit Schlüssel werden nur die für eine Frage nötigen Auszüge an Anthropic gesendet; jede Quelle wird angezeigt.</p></details>
           <details><summary data-i18n="q6">Wie entferne ich MailArchy wieder?</summary><p data-i18n="a6">MailArchy beenden, den Ordner %LOCALAPPDATA%\Programs\MailVault und die Startmenü-Verknüpfung löschen. Das Archiv bleibt davon unberührt.</p></details>
+          <details><summary data-i18n="q10">Bleibt die Ordnerstruktur erhalten?</summary><p data-i18n="a10">Beim ersten Abruf oder Import übernimmt MailArchy die vorhandenen Ordner. Danach wird jede neue E-Mail in dem Ordner archiviert, in dem sie beim Abruf liegt – meist im Posteingang. Verschieben Sie E-Mails später von Hand oder per Regel im Mailprogramm, bleiben sie im Archiv im Posteingang. Die Suche findet sie unabhängig vom Ordner.</p></details>
           <details><summary data-i18n="q9">Hieß MailArchy früher MailVault?</summary><p data-i18n="a9">Ja, bis Version 0.7. Bestehende Installationen werden automatisch umgestellt; Archiv und Einstellungen bleiben erhalten.</p></details>
         </div>
       </div>

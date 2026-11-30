@@ -271,21 +271,8 @@ svg use { fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: r
 .liste dd { margin: 0; color: var(--ink-2); max-width: 56ch; }
 
 /* Offen gebaut */
-.offen-innen { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
+.offen-text { max-width: 46rem; }
 .offen-text .knopf, .unterstuetzen-innen .knopf { margin-top: .75rem; }
-.gleise-titel { font: 600 .95rem/1.2 var(--f-text); color: var(--ink-2); margin-bottom: .7rem; }
-.gleise ul { list-style: none; margin: 0; padding: 0; border: 1px solid var(--line-strong); border-radius: 12px; overflow: hidden; background: var(--surface); }
-.gleise li + li { border-top: 1px solid var(--line); }
-.gleise a {
-  position: relative; overflow: hidden; display: flex; justify-content: space-between; align-items: center; gap: 1rem;
-  padding: .95rem 1.1rem; text-decoration: none; color: var(--ink);
-}
-.gleise a { transition: background-color 160ms ease-out; }
-.gleise a:hover { background: var(--accent-soft); }
-.gleis-was { font-weight: 600; position: relative; z-index: 2; }
-.gleis-wohin { display: inline-flex; align-items: center; gap: .5rem; color: var(--accent-ink); font-size: .95rem; text-align: right; position: relative; z-index: 2; }
-.gleis-wohin svg { width: 16px; height: 16px; flex: none; transition: transform 160ms ease-out; }
-.gleise a:hover .gleis-wohin svg { transform: translateX(3px); }
 
 /* Installation */
 
